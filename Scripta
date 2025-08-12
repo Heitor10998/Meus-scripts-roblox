@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heitor Script Hub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #00ffcc;
+        }
+        .script-box {
+            background: #222;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px auto;
+            max-width: 400px;
+            box-shadow: 0 0 10px #00ffcc;
+        }
+        button {
+            background: #00ffcc;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #00ccaa;
+        }
+        code {
+            display: block;
+            background: #333;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 5px;
+            text-align: left;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🔥 Heitor Script Hub 🔥</h1>
+    <p>Selecione e copie seus scripts para usar no executor</p>
+
+    <div class="script-box">
+        <h2>Build a Boat for Treasure</h2>
+        <code id="script1">print("Dks script Build a boat for treasure")</code>
+        <button onclick="copiar('script1')">Copiar Script</button>
+    </div>
+
+    <div class="script-box">
+        <h2>Lucky Block Battles</h2>
+        <code id="script2">print("Dks Lucky block script")</code>
+        <button onclick="copiar('script2')">Copiar Script</button>
+    </div>
+
+    <div class="script-box">
+        <h2>Forsaken Modded</h2>
+        <code id="script3">print("Forsaken Modded GUI Script")</code>
+        <button onclick="copiar('script3')">Copiar Script</button>
+    </div>
+
+    <script>
+        function copiar(id) {
+            let texto = document.getElementById(id).innerText;
+            navigator.clipboard.writeText(texto);
+            alert("✅ Script copiado!");
+        }
+    </script>
+
+</body>
+</html>
